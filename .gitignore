@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ambientes Virtuais e Variáveis de Ambiente
+venv/
+.venv/
+env/
+.env
+
+# Logs
+*.log
+app.log
+
+# IDEs
+.vscode/
+.idea/
+
+# Windows (Sistema e Artefatos)
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# PyInstaller (Artefatos de Build)
+build/
+dist/
+*.spec
+
+# Mac/Linux (limpeza geral, útil se compartilhar repositório)
+.DS_Store
+*~
+
+# Binários e Executáveis (Windows/Linux)
+*.exe
+*.dll
+*.so
+*.dylib
+*.bin
+*.iso

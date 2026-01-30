@@ -1,0 +1,15 @@
+<service>
+<id>CLPReader</id>
+<name>CLPReader Service</name>
+<description>Serviço para leitura de CLP via Modbus TCP</description>
+<executable>C:\Engegom\api\CLPReader.exe</executable>
+<startmode>Automatic</startmode>
+<log mode="rotate">
+<logpath>C:\Engegom\api\</logpath>
+<sizeThreshold>10240</sizeThreshold>
+<keepFiles>5</keepFiles>
+</log>
+<onfailure action="restart" delay="10 sec"/>
+<env name="API_HOST" value="0.0.0.0"/>
+<env name="API_PORT" value="8010"/>
+</service>
